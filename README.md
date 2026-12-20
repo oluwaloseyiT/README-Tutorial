@@ -5,11 +5,11 @@ Welcome! In this tutorial i would be walking you through step-by-step on writtin
 ---
 
 ## Table of Contents
-- [💡 Why write a README?](#intro)
-- [🛠️ Prerequisites](#prep)
-- [📚 Understand Markdown Formatting Syntax](#step1)
-- [📝 Write your README.md file](#step2)
-- [🏁 Conclusion](#end)
+- [Why write a README?](#intro)
+- [Prerequisites](#prep)
+- [Understand Markdown Formatting Syntax](#step1)
+- [Write your README.md file](#step2)
+- [Conclusion](#end)
 
 ---
 
